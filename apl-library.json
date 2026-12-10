@@ -3,7 +3,7 @@
  "package": "dacite",
  "version": "1.0.0",
  "title": "مكتبة dacite للغة APL",
- "description": "مكتبة dacite للغة APL. كلمات عربية للغة APL تلف حزمة dacite.",
+ "description": "بناء dataclasses من القواميس بأسماء عربية: فحص الأنواع والإعدادات.",
  "entry": "dacite_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
